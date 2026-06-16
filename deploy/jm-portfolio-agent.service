@@ -1,0 +1,17 @@
+[Unit]
+Description=JM Portfolio Agent (FastAPI + LangGraph)
+After=network.target jm-portfolio.service
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/jm-portfolio
+ExecStart=/home/ubuntu/jm-portfolio/deploy/start-agent.sh
+Restart=always
+RestartSec=5
+Environment=DEEPSEEK_API_KEY=
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

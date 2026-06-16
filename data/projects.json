@@ -1,0 +1,955 @@
+{
+  "version": "1.1",
+  "owner": "Jamie (傅杨晶铭)",
+  "updated": "2026-06-13",
+  "profile": {
+    "name": "傅杨晶铭 (Jamie)",
+    "title": "AI Product Manager · Builder · Women in Tech",
+    "email": "yangjingming.fu@outlook.com",
+    "phone": "17841107237",
+    "location": "深圳",
+    "education": "麦吉尔大学 QS27 · 经济学(主修) 统计/计算机(辅修) · 2019-2023",
+    "summary": "华为财经风控 AI 产品负责人，兼具经济学背景与AI撬动的全栈工程能力。\n擅长AI产品 从 0 到 1 孵化、Vibe Coding 工程落地、端到端产品管理及跨团队协同。\nAI 实践者，同时运营多个个人 AI 项目（FemTech、自动化工具等）。"
+  },
+  "site": {
+    "hero": {
+      "name": "Jamie",
+      "fullTitle": "AI Product Manager & Builder",
+      "location": "Shenzhen, CN",
+      "taglines": [
+        "I build things that matter.",
+        "Vibe Coding practitioner.",
+        "Women in Tech advocate."
+      ],
+      "about": [
+        "> 华为财经风控 AI 产品负责人，麦吉尔大学经济学+统计/计算机背景",
+        "> Vibe Coding 独立交付智能全检Agent，现已上线并带来节约上百人年本需要人工抽检工作的直接收益",
+        "> Women in Tech 倡导者，主理并运营三个Tech项目"
+      ],
+      "badges": [
+        "Huawei",
+        "McGill QS#27",
+        "WiT",
+        "Vibe Coder"
+      ],
+      "stats": [
+        {
+          "label": "Projects Built",
+          "value": "8+"
+        },
+        {
+          "label": "AI Agents",
+          "value": "3"
+        },
+        {
+          "label": "Hackathons",
+          "value": "1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/FYJM-jpg",
+        "icon": "gh"
+      },
+      {
+        "label": "Email",
+        "href": "mailto:yangjingming.fu@gmail.com",
+        "icon": "mail"
+      },
+      {
+        "label": "小红书",
+        "href": "非要芥末",
+        "icon": "xhs"
+      },
+      {
+        "label": "微信",
+        "href": "18140053530",
+        "icon": "wx"
+      }
+    ],
+    "about": [
+      "麦吉尔大学经济学 + 统计/计算机辅修，QS #27。现任华为财经风控 AI 产品负责人，兼具经济学背景与AI撬动的全栈工程能力。",
+      "擅长AI产品 从 0 到 1 孵化、Vibe Coding 工程落地、端到端产品管理及跨团队协同，坚信最好的销售者是产品经理本身。",
+      "Women in Tech 倡导者，深圳女性黑客松 Z-Heronix一等奖获得者。相信 AI 是让普通人也能做产品的最大杠杆 —— Vibe Coding 坚定实践者。"
+    ],
+    "skills": [
+      "AI Product Management",
+      "Business Analysis",
+      "0→1 Product Incubation",
+      "Next.js",
+      "FastAPI",
+      "Python",
+      "WeChat Mini Program",
+      "Dify / AI Agent",
+      "LangChain",
+      "ChromaDB / RAG",
+      "Vibe Coding / Cursor",
+      "Supabase",
+      "Financial Risk Control"
+    ],
+    "footer": "// 羽毛球重炮手 · 茶水间手冲大师 · 网球、攀岩选修中 · 8月深圳Hyrox参赛选手"
+  },
+  "journey": [
+    {
+      "id": "j001",
+      "title": "麦吉尔大学 (McGill University)",
+      "subtitle": "经济学 (主修) · 统计 / 计算机 (辅修) · BSc · QS #27",
+      "period": "2019 — 2023",
+      "tags": [
+        "Econometrics",
+        "Data Mining",
+        "Statistical Analysis",
+        "CS"
+      ]
+    },
+    {
+      "id": "j002",
+      "title": "中国农业银行",
+      "subtitle": "数据挖掘 & 算法实习生（2个岗位并行）",
+      "period": "2022.06 — 2022.09",
+      "tags": [
+        "网上银行精准营销",
+        "反电信诈骗欺诈检测"
+      ]
+    },
+    {
+      "id": "j003",
+      "title": "华为 · 云山数字化部",
+      "subtitle": "BA / AI 产品 / Vibe Coding 工程师",
+      "period": "2023.09 — Present",
+      "tags": [
+        "业财数据产品(GAM)",
+        "统计报告平台",
+        "财经风控 AI Agent",
+        "Vibe Coding 工作坊"
+      ],
+      "isCurrent": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "p006",
+      "name": "StacyMoon Agent",
+      "role": "产品负责人 / Agent工程",
+      "org": "个人项目",
+      "period": "2026.05 - 至今",
+      "type": "personal",
+      "domain": [
+        "FemTech",
+        "AI Agent",
+        "健康科技",
+        "女性健康"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "LangGraph",
+        "FastAPI",
+        "OpenAI",
+        "Python",
+        "Docker",
+        "3D建模"
+      ],
+      "star": {
+        "situation": "围绝经期女性面临大量健康困惑，但专业医疗资源稀缺且信息碎片化严重，市场上缺乏有温度、可信赖的中文 AI 健康伴侣产品。",
+        "task": "从 0 到 1 打造围绝经期女性专属的 AI 健康顾问产品「月亮守护者」，覆盖品牌定位、技术架构、Agent 设计到部署上线的完整链路。",
+        "action": [
+          "完成 FemTech 竞品调研与品牌故事定义，确立差异化市场定位",
+          "基于 LangGraph 构建 AI Agent 多轮对话系统（意图识别、记忆管理、知识检索、安全护栏）",
+          "开发 Next.js 前端展示站 + FastAPI 后端 API，集成 OpenAI streaming 对话",
+          "完成 3D 月亮灯模型设计、服务器部署（首尔 Cloud）及完整 CI/CD 链路"
+        ],
+        "result": "v0.4.0 已发布并在线运行；形成完整的 FemTech 产品从 0 到 1 实践闭环"
+      },
+      "highlights": [
+        "LangGraph 多轮对话 Agent（意图识别/记忆/检索/安全护栏）",
+        "Next.js 前端 + FastAPI 后端 + Docker 部署完整链路",
+        "已上线运行于首尔服务器",
+        "FemTech 竞品调研 + 品牌 IP 定义"
+      ],
+      "achievements": [
+        "v0.4.0 发布并线上运行",
+        "完整的 FemTech 产品 0 到 1 实践"
+      ],
+      "skills_demonstrated": [
+        "AI Agent 设计",
+        "全栈开发",
+        "产品策划",
+        "Docker 部署",
+        "FemTech 领域洞察",
+        "品牌建设"
+      ],
+      "portfolio_url": "https://stacymoon.jm-portfolio.com",
+      "jd_tags": [
+        "AI产品经理",
+        "AI Agent",
+        "全栈",
+        "健康科技",
+        "创业",
+        "0到1",
+        "FemTech"
+      ],
+      "scope": "personal",
+      "status": "Beta",
+      "desc": "基于 LangGraph 的围绝经期 AI 健康顾问，v1 已上线运行。"
+    },
+    {
+      "id": "p010",
+      "name": "智能全检 Agent",
+      "role": "AI 产品 / 模块负责人",
+      "org": "华为 · 财经风控产品",
+      "period": "2026.H1 - 至今",
+      "type": "work",
+      "domain": [
+        "金融风控",
+        "智能质检",
+        "人机协作",
+        "数据飞轮",
+        "DeepAgent"
+      ],
+      "tech_stack": [
+        "LangGraph",
+        "LangChain",
+        "FastAPI",
+        "DeepAgent",
+        "Cursor (Vibe Coding)",
+        "Agent 架构设计",
+        "API 设计",
+        "三层架构(业务/引擎/输出)",
+        "状态机编排"
+      ],
+      "star": {
+        "situation": "财经风控场景长期依赖人工抽检校验，效率瓶颈明显且覆盖不足，业务迫切需要从「手工抽检」向「智能全检」转型。同时团队缺乏 AI 工程化能力，传统开发模式周期长、试错成本高。",
+        "task": "作为产品+工程双角色，负责智能全检 Agent 的方案设计到 MVP 落地：明确人机协作 TOBE 旅程，完成架构设计与评审，并通过 Vibe Coding 模式实现前后端打通，完成首轮从人工到智能的转化验证。",
+        "action": [
+          "主导完成《智能全检 Agent 高阶方案》设计，提出三层架构（业务层 / 引擎层 / 输出层），实现场景接入零代码改造，为平台规模化扩展奠定基础；方案通过专家评审并获得业务深度认可",
+          "采用 Vibe Coding 模式，基于 **DeepAgent** 框架独立完成 Agent MVP 开发：多步骤人机协作循环、RAG 检索增强、**记忆模块设计**（跨会话上下文管理与状态追踪）、Prompt 工程，前后端全链路打通并进入服务化封装阶段",
+          "推动校验要素从「手工抽检」向「智能全检」的首轮转化落地，建立可量化的效能验证基线；H2 目标：覆盖率显著提升 + 人工作业减负 ≥50%",
+          "参与模型构建 Agent 协同方案设计，完成账务侧会计作业旅程梳理，支撑跨团队试点推进"
+        ],
+        "result": "方案通过专家评审并获得业务部门深度认可；MVP 已完成前后端全链路打通并进入服务化封装阶段；H2 目标：覆盖率显著提升 + 人工作业减负 ≥50%"
+      },
+      "highlights": [
+        "三层架构（业务层/引擎层/输出层）实现场景接入零代码改造",
+        "Vibe Coding 模式独立完成 Agent MVP（**DeepAgent** 框架 + RAG + 记忆模块设计）",
+        "校验要素从「手工抽检」→「智能全检」首轮转化",
+        "方案通过专家评审，获业务部门深度认可"
+      ],
+      "achievements": [
+        "《EBG 智能全检 Agent 高阶方案》通过专家评审",
+        "MVP 前后端联调完成，进入服务化阶段",
+        "H2 规划目标：减负 ≥50% + 覆盖率显著提升"
+      ],
+      "skills_demonstrated": [
+        "AI Agent 设计与架构",
+        "Vibe Coding / AI 辅助开发",
+        "FastAPI / **LangGraph** 工程能力",
+        "0 到 1 产品孵化",
+        "跨域协同与技术布道"
+      ],
+      "portfolio_url": "",
+      "jd_tags": [
+        "AI产品经理",
+        "AI Agent",
+        "Vibe Coding",
+        "FastAPI",
+        "风控",
+        "0到1",
+        "LangGraph",
+        "LangChain"
+      ],
+      "scope": "work",
+      "status": "Live",
+      "desc": "财经风控场景从「手工抽检」向「智能全检」转型。三层架构（业务/引擎/输出）实现零代码改造。Vibe Coding 独立完成 MVP，Agent上线节省原来手工抽检工作80%的时间，并扩大了质检范围，单作业场景可节约两人年的工作量。"
+    },
+    {
+      "id": "p012",
+      "name": "AI 原生工作坊",
+      "role": "发起人 / 主讲人",
+      "org": "华为 · 财经数字化",
+      "period": "2026.H1 - 至今",
+      "type": "work-internal",
+      "domain": [
+        "AI 工程化",
+        "团队赋能",
+        "技术布道",
+        "效率工具"
+      ],
+      "tech_stack": [
+        "Cursor",
+        "Vibe Coding",
+        "AI 辅助开发工作流",
+        "培训设计",
+        "工具包沉淀"
+      ],
+      "star": {
+        "situation": "团队成员普遍缺乏 AI 辅助开发经验，传统开发模式下原型验证周期长、试错成本高。团队需要快速掌握 AI Native 工作方式以支撑 Agent 等新业务的快速迭代。",
+        "task": "设计并主导团队 Vibe Coding 能力建设，通过实战工作坊形式让成员亲身体验 AI 辅助开发的提效效果，沉淀可复用的工具包和工作方法。",
+        "action": [
+          "策划并主讲《30 分钟从灵感到现实：Cursor 原型实战》工作坊，以 hands-on 方式展示 AI 辅助开发的完整 workflow",
+          "输出 Vibe Coding 提效工具包 v1（含 Prompt 模板、最佳实践清单、常用快捷键等），降低团队上手门槛",
+          "持续推动 AI 原生工作方式在团队内扩散，带动更多成员完成 AI 辅助工作转型",
+          "主导风控 AI 知识圈共建，助力财经数字化 AI 问答\"1+4\"体系搭建，营造知识分享氛围"
+        ],
+        "result": "Vibe Coding 方法论从 0 到 1 建立，工具包被多 team 复用，多名成员开始在日常工作中使用 AI 工具，并重塑个人工作流和 Agent First 产品设计思维"
+      },
+      "highlights": [
+        "策划主讲《30分钟从灵感到现实：Cursor 原型实战》工作坊",
+        "输出 Vibe Coding 提效工具包 v1，降低团队上手门槛",
+        "推动 AI 原生工作方式在团队落地",
+        "主导风控 AI 知识圈共建，助力 \"1+4\" 问答体系搭建"
+      ],
+      "achievements": [
+        "团队 Vibe Coding 方法论从 0 到 1 建立",
+        "工具包被多 team 复用",
+        "多名成员重塑个人工作流和 Agent First 产品设计思维"
+      ],
+      "skills_demonstrated": [
+        "技术布道与培训设计",
+        "团队能力建设",
+        "知识管理",
+        "影响力构建",
+        "AI 工作流设计"
+      ],
+      "portfolio_url": "",
+      "jd_tags": [
+        "技术布道",
+        "培训",
+        "AI工具",
+        "团队领导力",
+        "知识管理",
+        "Cursor"
+      ],
+      "scope": "work",
+      "status": "Live"
+    },
+    {
+      "id": "p007",
+      "name": "HerInspiration — 小红书选题灵感系统",
+      "role": "产品负责人 / 开发者",
+      "org": "个人项目",
+      "period": "2026 - 至今",
+      "type": "personal",
+      "domain": [
+        "内容运营",
+        "自动化",
+        "AI 工具",
+        "效率工具"
+      ],
+      "tech_stack": [
+        "Python",
+        "内容指纹算法",
+        "自动化脚本",
+        "JSON 数据库",
+        "定时任务"
+      ],
+      "star": {
+        "situation": "小红书内容运营过程中选题重复率高、灵感管理分散，手动整理耗时且容易遗漏优质选题，缺乏系统化的选题去重和周报生成工具。",
+        "task": "构建自动化的选题管理系统，实现灵感采集、去重、周报生成的全流程自动化。",
+        "action": [
+          "设计 JSON 结构化选题数据库 schema，支持多维度标签分类",
+          "实现内容指纹算法用于选题相似度检测（>80% 相似度自动跳过）",
+          "编写 weekly_digest.py 周报生成脚本 + daily_log.py 日志模块",
+          "整合推送通知链路：数据库读取 → 指纹计算 → 周报生成 → 去重检查 → 推送通知"
+        ],
+        "result": "自动化运营 workflow 上线运行，显著减少人工重复劳动，选题重复率下降"
+      },
+      "highlights": [
+        "内容指纹去重机制（>80% 相似度跳过）",
+        "完整自动化工作流：采集 → 去重 → 周报 → 推送",
+        "JSON 结构化数据库 + 多维标签体系"
+      ],
+      "achievements": [
+        "自动化运营 workflow 减少人工重复劳动",
+        "选题管理效率显著提升"
+      ],
+      "skills_demonstrated": [
+        "自动化工具设计",
+        "算法设计(去重)",
+        "内容运营",
+        "Python 开发",
+        "效率优化"
+      ],
+      "portfolio_url": "",
+      "jd_tags": [
+        "自动化",
+        "Python",
+        "内容运营",
+        "效率工具",
+        "产品思维",
+        "数据处理"
+      ],
+      "scope": "personal",
+      "status": "WIP",
+      "desc": "热点抓取 → 关键词匹配打分 → 每周内容日历自动生成。Python 驱动的内容运营自动化工具。"
+    },
+    {
+      "id": "p008",
+      "name": "jm-portfolio — 个人作品集网站",
+      "role": "全栈开发者",
+      "org": "个人项目",
+      "period": "2026 - 至今",
+      "type": "personal",
+      "domain": [
+        "个人品牌",
+        "Web 开发",
+        "AI 联动",
+        "求职工具"
+      ],
+      "tech_stack": [
+        "Next.js 16 (Turbopack)",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Vercel AI SDK",
+        "Framer Motion",
+        "OpenAI",
+        "Cloudflare Pages"
+      ],
+      "star": {
+        "situation": "需要一个集中展示个人技术项目经历的作品集站点，同时希望具备 JD 匹配能力，未来投递不同岗位时可动态推荐最相关的项目经历和链接。",
+        "task": "从 0 到 1 构建现代化个人作品集网站，集成 AI 聊天互动功能和项目经历数据库，支持未来 JD 匹配推荐。",
+        "action": [
+          "使用 Next.js 16 + TypeScript + Tailwind CSS v4 搭建响应式作品集站（Hero/About/Skills/Experience/Projects/Contact 六大板块）",
+          "集成 Vercel AI SDK + OpenAI API 实现 AI 聊天互动功能",
+          "构建结构化项目经历数据库（projects.json），每个项目包含 STAR 经历 + 技术栈 + JD 标签",
+          "开发 JD 匹配工具（jd_matcher.py）：输入职位描述 → 匹配最相关项目 → 输出个人站链接 + 面试建议",
+          "配置 wrangler.toml 支持 Cloudflare Pages 一键部署"
+        ],
+        "result": "Build 通过，本地预览正常；项目数据库和匹配工具已就绪；待打磨视觉后上线"
+      },
+      "highlights": [
+        "Next.js 16 + Tailwind CSS v4 + Framer Motion 现代化技术栈",
+        "Vercel AI SDK + OpenAI streaming AI 聊天",
+        "STAR 结构化项目数据库 + JD 智能匹配引擎",
+        "Cloudflare Pages 部署就绪"
+      ],
+      "achievements": [
+        "Build 零错误通过",
+        "项目库 9 个 STAR 条目 + JD 匹配工具就绪"
+      ],
+      "skills_demonstrated": [
+        "React/Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "AI 集成",
+        "前端工程化",
+        "产品思维"
+      ],
+      "portfolio_url": "https://jm-portfolio.com",
+      "jd_tags": [
+        "前端",
+        "React",
+        "Next.js",
+        "TypeScript",
+        "AI",
+        "全栈",
+        "作品集"
+      ]
+    },
+    {
+      "id": "p013",
+      "name": "基于 MCP 的多 Agent 协作架构",
+      "role": "Agent 层负责人 / MCP Server 设计者",
+      "org": "个人项目团队",
+      "period": "2026 - 至今",
+      "type": "personal",
+      "domain": [
+        "MCP",
+        "Agent 协作",
+        "架构设计",
+        "DevOps"
+      ],
+      "tech_stack": [
+        "MCP (Model Context Protocol)",
+        "REST API",
+        "Agent 架构",
+        "云服务器部署",
+        "Claude Code"
+      ],
+      "star": {
+        "situation": "多人协作的 AI 产品开发中，Agent 层与编码层之间存在信息断层，缺乏高效的自动化协作机制，开发和运维阶段依赖人工中转。",
+        "task": "在 4 人团队中担任 Agent 层负责人，设计 AI 对话引擎并通过 MCP 暴露工具集给队友的编码 Agent 直接调用，实现「AI 编码助手 ↔ 部署系统」端到端自动化。",
+        "action": [
+          "负责 AI 对话引擎完整设计：感知/决策/表达三层架构 + 隐私分级模型",
+          "设计并实现 MCP Server（5 个只读工具）：健康检查、对话测试、RAG 知识库状态查询、服务器日志拉取、知识源文件列表",
+          "双通道协作：运行时 REST API 对接 Web App；开发运维阶段通过 MCP 暴露工具集，支持队友 Claude Code 通过 stdio 直连部署服务器（HTTPS + SSH）",
+          "实现端到端自动化运维：自检、故障排查、知识库更新验证，无需人工中转"
+        ],
+        "result": "MCP Server 已上线运行；队友 Claude Code 可直连部署服务器完成自动化运维；团队协作效率显著提升"
+      },
+      "highlights": [
+        "4 人团队 Agent 层负责人，AI 对话引擎三层架构设计",
+        "MCP Server（5 只读工具）设计与实现",
+        "Claude Code ↔ 部署服务器端到端自动化（stdio + HTTPS + SSH）",
+        "双通道协作：REST API（运行时）+ MCP（开发运维）"
+      ],
+      "achievements": [
+        "MCP 多 Agent 协作架构落地运行",
+        "消除 Agent 层与编码层信息断层"
+      ],
+      "skills_demonstrated": [
+        "MCP / Agent 协作架构设计",
+        "API 设计与实现",
+        "云服务器部署与运维",
+        "跨角色技术协同"
+      ],
+      "portfolio_url": "",
+      "jd_tags": [
+        "AI Agent",
+        "MCP",
+        "架构设计",
+        "协作系统",
+        "DevOps"
+      ],
+      "scope": "personal",
+      "status": "Live",
+      "desc": "基于 MCP 的多 Agent 协作架构。4 人团队中担任 Agent 层负责人，设计 MCP Server 实现编码 Agent 与部署系统的自动化对接。"
+    },
+    {
+      "id": "p011",
+      "name": "财报质量智能化转型",
+      "role": "需求负责人 / 架构规划",
+      "org": "华为 · 财经风控产品",
+      "period": "2025.H2 - 至今",
+      "type": "work-internal",
+      "domain": [
+        "财报智能化",
+        "ARM",
+        "质量管理",
+        "转型规划"
+      ],
+      "tech_stack": [
+        "需求管理",
+        "路标规划",
+        "决策树(DECISION_TREE)",
+        "BA 应用架构",
+        "双周对齐机制"
+      ],
+      "star": {
+        "situation": "在 5 年+历史的风控平台上持续挖掘可智能化转型的机会点，业务流程长期依赖人工操作，缺乏系统性的数字化和智能化路径。",
+        "task": "规划智能化演进路径并纳入平台架构升级路标；主导数字化能力建设，将抽象业务流程纳入系统，助力业务逻辑白盒化和组织减熵。",
+        "action": [
+          "规划智能化演进路径：在 5 年+ 历史的风控平台上持续挖掘可智能化转型的机会点，并纳入平台架构升级路标",
+          "主导数字化能力建设：通过深入用户业务访谈与作业旅程梳理，将抽象的业务流程纳入数字化建设，助力业务逻辑白盒化和组织减熵；2026.H1 目标 100% 高质量交付"
+        ],
+        "result": "智能化转型机会点已纳入平台架构路标；数字化建设有序推进，2026.H1 目标 100% 高质量交付"
+      },
+      "highlights": [
+        "规划智能化演进路径：持续挖掘可智能化转型机会点，纳入平台架构升级路标",
+        "主导数字化能力建设：业务流程纳入数字化，助力白盒化和组织减熵",
+        "2026.H1 目标 100% 高质量交付"
+      ],
+      "achievements": [
+        "智能化转型机会点纳入平台架构路标",
+        "2026.H1 目标 100% 高质量交付"
+      ],
+      "skills_demonstrated": [
+        "需求管理与基线化",
+        "路图规划与里程碑管理",
+        "跨部门沟通协调",
+        "BA 架构思维",
+        "敏捷交付"
+      ],
+      "portfolio_url": "",
+      "jd_tags": [
+        "产品经理",
+        "需求分析",
+        "B端产品",
+        "转型规划",
+        "财务管理",
+        "SaaS"
+      ],
+      "scope": "work",
+      "status": "Live"
+    },
+    {
+      "id": "p009",
+      "name": "Z-Heronix 深圳女性黑客松",
+      "role": "一等奖获得者",
+      "org": "Women in Tech 社区",
+      "period": "2026.05",
+      "type": "community",
+      "domain": [
+        "FemTech",
+        "健康科技",
+        "Women in Tech",
+        "AI Agent"
+      ],
+      "tech_stack": [
+        "AI Agent 设计",
+        "状态机编排",
+        "长期记忆机制",
+        "产品架构"
+      ],
+      "star": {
+        "situation": "深圳首届面向女性的科技黑客松，需要一个有技术深度和产品完整性的项目参赛。",
+        "task": "以自研 FemTech 方向 AI 健康产品原型参赛，从 0 到 1 设计并落地健康咨询 AI Agent。",
+        "action": [
+          "参加深圳首届面向女性的科技黑客松，以自研 FemTech 方向 AI 健康产品原型参赛并荣获一等奖",
+          "从 0 到 1 设计并落地健康咨询 AI Agent：基于多步骤状态机编排实现意图识别→知识检索→个性化回复的完整对话链路，集成长期记忆机制（跨会话追踪用户画像与健康趋势），形成可量化的效果评估闭环",
+          "完成竞品调研与品牌定义，确立差异化市场定位，形成完整 0→1 产品闭环"
+        ],
+        "result": "荣获 Z-Heronix 一等奖；产品已完成 MVP 并在线运行"
+      },
+      "highlights": [
+        "深圳首届女性黑客松一等奖",
+        "FemTech 方向 AI 健康产品原型：健康咨询 Agent + 长期记忆机制",
+        "0→1 产品闭环：竞品调研 → 品牌定义 → MVP 落地 → 在线运行"
+      ],
+      "achievements": [
+        "Z-Heronix 深圳女性黑客松一等奖",
+        "FemTech AI 健康产品 MVP 已上线运行"
+      ],
+      "skills_demonstrated": [
+        "AI Agent 设计",
+        "FemTech / 健康科技产品策划",
+        "0 到 1 产品孵化",
+        "状态机编排与记忆机制设计"
+      ],
+      "portfolio_url": "",
+      "jd_tags": [
+        "AI产品经理",
+        "AI Agent",
+        "FemTech",
+        "健康科技",
+        "0到1",
+        "黑客松"
+      ]
+    },
+    {
+      "id": "p002",
+      "name": "统计报告平台架构升级",
+      "role": "负责人 / 核心贡献者",
+      "org": "华为 · 云山数字化部-业财数据产品",
+      "period": "2025.H1",
+      "type": "work",
+      "domain": [
+        "数据中台",
+        "配置化平台",
+        "统计报表"
+      ],
+      "tech_stack": [
+        "配置化设计",
+        "数据建模",
+        "多源异构数据接入",
+        "规则引擎",
+        "流程优化"
+      ],
+      "star": {
+        "situation": "统计报告平台面临架构稳定性挑战，多源异构数据接入流程复杂且不可配置，每次新场景接入都需要大量开发工作量，无法满足业务敏捷诉求。",
+        "task": "作为负责人主导架构升级，解决接入复杂度和规则管理的痛点，为后续规模化打下基础。",
+        "action": [
+          "调研中台各团队数据接入流程，创新设计通用配置化接入解决方案，实现标准数据接入的配置化开发和业务化管理",
+          "负责用户交互设计及数据模型关联影响优化，协同各模块打通统计规则结构化管理的迭代链路",
+          "牵头数据模型设计，通过深度调研内部流程与数据分析，助力 ICT 产业及算力资源核算实施"
+        ],
+        "result": "奠定架构稳定性基础；规则中心结构化升级完成；内部领用类场景核算方案成功落地"
+      },
+      "highlights": [
+        "创新设计配置化接入方案：多源异构通用解决方案",
+        "规则中心结构化升级：用户交互 + 数据模型关联优化",
+        "ICT产业及算力资源核算方案牵头落地"
+      ],
+      "achievements": [
+        "半年度 A 绩效",
+        "业务好评",
+        "年度关键迭代项目核心成员"
+      ],
+      "skills_demonstrated": [
+        "系统架构设计",
+        "数据建模",
+        "跨团队协调",
+        "技术方案设计",
+        "复杂业务抽象"
+      ],
+      "portfolio_url": "",
+      "jd_tags": [
+        "产品经理",
+        "数据平台",
+        "中台",
+        "架构设计",
+        "SaaS",
+        "B端产品"
+      ],
+      "scope": "work"
+    },
+    {
+      "id": "p001",
+      "name": "通用分析模型",
+      "role": "BA / 模块负责人",
+      "org": "华为 · 云山数字化部-业财数据产品",
+      "period": "2024.03 - 2025.02",
+      "type": "work",
+      "domain": [
+        "金融风控",
+        "数据产品",
+        "智能风控"
+      ],
+      "tech_stack": [
+        "需求分析",
+        "原型设计(Figma)",
+        "高保真设计",
+        "MVP孵化",
+        "培训宣讲"
+      ],
+      "star": {
+        "situation": "「云山」数字化攻坚期，业务急需一个能支撑业务连续性与智能风控的通用分析模型，但项目从零启动，无现成参考。",
+        "task": "作为核心 BA 负责产品从 0 到 1 孵化，包括需求分析、原型设计、版本管理到多地推广的全链路工作。",
+        "action": [
+          "破窗期：负责前端需求分析、交互原型与高保真设计，高效推动 MVP 版本上线",
+          "实施期：负责端到端版本管理——需求拆解、开发跟进与质量把控，确保核心功能 100% 按时高质量上线",
+          "推广期：深入一线多地，主导面向代表处业务团队的模型操作培训与宣讲，促进业务价值闭环"
+        ],
+        "result": "MVP 按时上线并进入规模化推广阶段；获得业务好评；个人获评部门年度优秀个人和优秀输出奖"
+      },
+      "highlights": [
+        "从 0 到 1 孵化 MVP：前端需求分析 → 交互原型 → 高保真设计 → 上线",
+        "端到端版本管理：需求拆解 + 开发跟进 + 质量把控 = 核心 100% 按时交付",
+        "多地推广：面向代表处业务团队培训宣讲，促进价值闭环"
+      ],
+      "achievements": [
+        "部门年度优秀个人",
+        "优秀输出奖",
+        "业务好评"
+      ],
+      "skills_demonstrated": [
+        "产品规划",
+        "MVP 孵化",
+        "跨团队协作",
+        "用户培训",
+        "端到端交付"
+      ],
+      "portfolio_url": "",
+      "jd_tags": [
+        "产品经理",
+        "数据分析",
+        "风控",
+        "B端产品",
+        "SaaS",
+        "0到1"
+      ],
+      "scope": "work",
+      "status": "Done"
+    },
+    {
+      "id": "p003",
+      "name": "网上银行精准营销",
+      "role": "数据挖掘实习生",
+      "org": "中国农业银行",
+      "period": "2022.07 - 2022.09",
+      "type": "internship",
+      "domain": [
+        "金融科技",
+        "精准营销",
+        "数据分析"
+      ],
+      "tech_stack": [
+        "SQL",
+        "Python (Jupyter Notebook)",
+        "数据清洗",
+        "客户分层"
+      ],
+      "star": {
+        "situation": "农行网上银行拥有海量移动客户数据（35万+），但缺乏有效的客户分层和精准营销策略，营销投放效率偏低。",
+        "task": "作为数据挖掘实习生，负责客户数据的清洗、分析与目标群体筛选，支撑精准营销白名单提取。",
+        "action": [
+          "使用 SQL 和 Jupyter Notebook 对 35 万+ 移动银行客户数据库进行清洗与整理",
+          "完成有效客户数据过滤、目标客户群体检索",
+          "基于数据分析结果提取营销白名单，优化投放策略"
+        ],
+        "result": "提升营销转化率 10%"
+      },
+      "highlights": [
+        "对 35 万+ 移动银行客户数据进行清洗与整理",
+        "完成有效客户数据过滤、目标客户群体检索及营销白名单提取"
+      ],
+      "achievements": [
+        "提升营销转化率 10%"
+      ],
+      "skills_demonstrated": [
+        "SQL",
+        "数据分析",
+        "用户画像",
+        "营销策略"
+      ],
+      "portfolio_url": "",
+      "jd_tags": [
+        "数据分析师",
+        "SQL",
+        "Python",
+        "金融",
+        "营销"
+      ],
+      "status": "Done"
+    },
+    {
+      "id": "p004",
+      "name": "财务欺诈检测（反电信诈骗）",
+      "role": "算法实习生",
+      "org": "中国农业银行",
+      "period": "2022.07 - 2022.09",
+      "type": "internship",
+      "domain": [
+        "金融风控",
+        "反欺诈",
+        "机器学习"
+      ],
+      "tech_stack": [
+        "Python",
+        "机器学习",
+        "欺诈检测模型",
+        "专家规则"
+      ],
+      "star": {
+        "situation": "电信诈骗案件频发，现有监控模型的识别准确率有待提升，日均处理 40 万+ 数据量，黑名单客户识别存在漏报风险。",
+        "task": "参与反诈监控模型的迭代优化工作，结合专家知识与代码逻辑改进来提升模型表现。",
+        "action": [
+          "参与电信诈骗监控模型迭代优化",
+          "根据专家指标改进运行代码逻辑，融合规则引擎与 ML 模型",
+          "日均处理数据量 40 万+，进行大规模特征计算与预测"
+        ],
+        "result": "累计识别黑名单客户 100+，模型准确率提升 3%"
+      },
+      "highlights": [
+        "参与电信诈骗监控模型迭代优化",
+        "根据专家指标改进运行代码逻辑",
+        "日均处理数据量 40 万+"
+      ],
+      "achievements": [
+        "累计识别黑名单客户 100+",
+        "模型准确率提升 3%"
+      ],
+      "skills_demonstrated": [
+        "ML 模型优化",
+        "反欺诈",
+        "大数据处理",
+        "规则引擎"
+      ],
+      "portfolio_url": "",
+      "jd_tags": [
+        "风控",
+        "机器学习",
+        "反欺诈",
+        "Python",
+        "金融科技"
+      ],
+      "status": "Done"
+    },
+    {
+      "id": "p005",
+      "name": "Fairsay — 会议参与度 AI 插件",
+      "role": "Fellow / 核心开发者",
+      "org": "AI4Good Lab (蒙特利尔)",
+      "period": "2022.05 - 2022.07",
+      "type": "open-source",
+      "domain": [
+        "AI/ML",
+        "协作工具",
+        "语音处理",
+        "Women in Tech",
+        "小模型"
+      ],
+      "tech_stack": [
+        "TensorFlow",
+        "PyTorch",
+        "CNN",
+        "深度学习",
+        "Python"
+      ],
+      "star": {
+        "situation": "线上会议日益普及，但参会者的参与度和发言公平性难以量化评估，尤其是女性在会议中被频繁打断的问题缺乏有效监测手段。",
+        "task": "作为 AI4Good Lab Fellow，设计一款能够实时检测会议讨论度和打断行为的 AI 插件，促进线上会议的包容性。",
+        "action": [
+          "设计提高线上会议人员参与度的 AI 插件架构（Fairsay）",
+          "使用 TensorFlow 和 PyTorch 构建 CNN 模型进行音频特征学习",
+          "实现话题讨论度检测和打断行为探测功能",
+          "进行模型训练、测试与精度调优"
+        ],
+        "result": "CNN 模型平均精度得分达到 0.7/1.0，验证了技术可行性"
+      },
+      "highlights": [
+        "设计提高线上会议人员参与度的 AI 插件",
+        "检测会议话题讨论度及打断行为",
+        "CNN 模型训练测试，精度 0.7/1.0"
+      ],
+      "achievements": [
+        "AI4Good Lab Fellow 入选",
+        "精度平均得分 0.7/1.0"
+      ],
+      "skills_demonstrated": [
+        "深度学习",
+        "CNN",
+        "音频处理",
+        "AI 产品设计",
+        "社会影响导向的产品思维"
+      ],
+      "portfolio_url": "https://github.com/jm-fairsay",
+      "jd_tags": [
+        "AI",
+        "机器学习",
+        "深度学习",
+        "Python",
+        "产品创新",
+        "社会责任"
+      ],
+      "scope": "personal",
+      "status": "Beta",
+      "desc": "AI4Good Lab 开源项目。会议打断行为识别 AI 工具，聚焦职场公平与多元包容（DEI）。"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "数据管理工程技术 — 数据技术及产品/系统领域公共与设计基础",
+      "level": "专业级"
+    },
+    {
+      "name": "需求分析认证",
+      "level": "工作级"
+    },
+    {
+      "name": "GaussDB 数据库认证",
+      "level": "工作级"
+    }
+  ],
+  "skills": {
+    "product": [
+      "需求分析与规划",
+      "MVP 从 0 到 1 孵化",
+      "原型设计与高保真",
+      "端到端项目管理",
+      "跨团队协调",
+      "用户研究与培训",
+      "路标规划与里程碑管理",
+      "技术布道与团队赋能"
+    ],
+    "technical": [
+      "Python",
+      "SQL",
+      "JavaScript/TypeScript",
+      "Next.js 16",
+      "FastAPI",
+      "HTML/CSS/Tailwind v4",
+      "Docker",
+      "Git",
+      "Cursor / Vibe Coding",
+      "Dify"
+    ],
+    "ai_ml": [
+      "LangGraph / AI Agent 设计",
+      "OpenAI API / Vercel AI SDK",
+      "机器学习基础 (CNN/深度学习)",
+      "Prompt Engineering",
+      "Dify 平台应用",
+      "AI 原生开发工作流"
+    ],
+    "domain": [
+      "金融风控 / 财经数字化",
+      "AI Agent / 智能质检",
+      "数据中台 / SaaS 平台",
+      "FemTech / 健康科技",
+      "内容运营自动化",
+      "Vibe Coding & AI 工程化"
+    ]
+  }
+}

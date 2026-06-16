@@ -1,0 +1,17 @@
+[Unit]
+Description=JM Portfolio Cloudflare Tunnel
+After=network.target jm-portfolio.service
+Requires=jm-portfolio.service
+
+[Service]
+Type=simple
+User=ubuntu
+
+# ── Quick Tunnel: auto-generates random *.trycloudflare.com URL ──
+#    Logs URL to journalctl on start
+ExecStart=/usr/local/bin/cloudflared tunnel --url http://localhost:3000
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

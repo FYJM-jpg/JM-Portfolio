@@ -1,0 +1,17 @@
+[Unit]
+Description=JM Portfolio (Next.js)
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/jm-portfolio
+EnvironmentFile=/home/ubuntu/jm-portfolio/.env.production
+ExecStart=/home/ubuntu/jm-portfolio/start.sh
+Restart=always
+RestartSec=5
+TimeoutStartSec=60
+MemoryMax=768M
+
+[Install]
+WantedBy=multi-user.target
