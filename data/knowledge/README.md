@@ -29,7 +29,7 @@ data/knowledge/
 **最小集成（推荐起步）：**
 1. 整个文件夹走 Markdown loader → 按文件切 chunk（每个文件 1-3 个 chunk，看长度）
 2. 每文件顶部有 frontmatter，含 `tags` 和 `sensitivity` 两个字段
-3. embedding 用 `jina-embeddings-v2-base-zh`（已验证，768 维，中文效果好；和 StacyMoon RAG 同款）
+3. embedding 用 `BAAI/bge-m3`（SiliconFlow，1024 维，中文效果好）
 4. retriever 给 k=4-6，加 `sensitivity ≤ 1` 的过滤条件（隐私保护）
 
 **进阶（Agent 主动分层查询）：**
