@@ -1,10 +1,31 @@
-# JM Portfolio
+<div align="center">
 
-JM（傅杨晶铭）的个人站点：作品集展示 + AI Host 数字分身。
+<a href="https://fyjm.online">
+  <img src="assets/readme-banner.gif" alt="JM Portfolio — Cyberpunk terminal hero with typewriter taglines" width="100%" />
+</a>
 
-访客可以浏览项目与经历，也可以与 AI Host 对话——了解背景、询问项目细节，或粘贴 JD 查看匹配度。
+<br />
 
-**线上地址：** [fyjm.online](https://fyjm.online)
+<h1>JM Portfolio</h1>
+
+<p>
+  <strong>作品集 + AI Host 数字分身</strong><br />
+  浏览项目与经历 · 与 AI Host 对话 · 粘贴 JD 查看匹配度
+</p>
+
+<p>
+  <a href="https://fyjm.online"><img src="https://img.shields.io/badge/▶_Live-fyjm.online-00ffff?style=for-the-badge&labelColor=0f172a" alt="Live Demo" /></a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Next.js-16-000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js 16" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/LangGraph-Agent-00ffff?style=flat-square&labelColor=1e293b" alt="LangGraph" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/RAG-ChromaDB-22c55e?style=flat-square&labelColor=1e293b" alt="RAG" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/SiliconFlow-LLM_+_Embed-6366f1?style=flat-square&labelColor=1e293b" alt="SiliconFlow" />
+</p>
+
+</div>
 
 ---
 
@@ -165,6 +186,14 @@ bash deploy/deploy.sh
 - `.env.local`（含 `SILICONFLOW_API_KEY`）
 - Nginx + Let's Encrypt 证书
 - Node.js（nvm）+ Python 3.10+
+
+### 重新生成 README 动画横幅
+
+```bash
+python3 scripts/generate_readme_banner.py
+```
+
+使用 `public/avatar.png` 与 `data/assets/resume_banner.png`，复刻站点 Cyberpunk 终端 Hero 风格。
 
 ---
 

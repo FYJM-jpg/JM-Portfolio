@@ -8,7 +8,8 @@
     "dev:all": "npm run dev:agent & npm run dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "readme:banner": "python3 scripts/generate_readme_banner.py"
   },
   "dependencies": {
     "@ai-sdk/openai": "^3.0.64",
