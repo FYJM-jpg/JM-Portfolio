@@ -6,8 +6,14 @@ set -e
 
 SERVER="ubuntu@43.128.150.218"
 REMOTE_DIR="/home/ubuntu/jm-portfolio"
-SSH="ssh -o StrictHostKeyChecking=accept-new $SERVER"
-SCP="scp -o StrictHostKeyChecking=accept-new"
+SSH_IDENTITY="${SSH_IDENTITY:-$HOME/.ssh/stacymoon_deploy}"
+SSH_OPTS="-o StrictHostKeyChecking=accept-new"
+if [ -f "$SSH_IDENTITY" ]; then
+  SSH_OPTS="$SSH_OPTS -i $SSH_IDENTITY"
+fi
+SSH="ssh $SSH_OPTS $SERVER"
+SCP="scp $SSH_OPTS"
+RSYNC_SSH="ssh $SSH_OPTS"
 
 echo "==============================================="
 echo "  JM Portfolio Deploy"
@@ -15,11 +21,17 @@ echo "==============================================="
 
 # ── 1. Sync files (exclude node_modules, .next, venv) ──
 echo "[1/6] Syncing files to server..."
-rsync -avz --delete \
+rsync -avz --delete -e "$RSYNC_SSH" \
   --exclude 'node_modules' \
   --exclude '.next' \
   --exclude 'out' \
   --exclude 'agent-venv' \
+  --exclude '.venv' \
+  --exclude 'output' \
+  --exclude '.cursor' \
+  --exclude '.agents' \
+  --exclude '.workbuddy' \
+  --exclude 'job-hunter.zip' \
   --exclude '__pycache__' \
   --exclude '*.pyc' \
   --exclude '.git' \
@@ -46,6 +58,18 @@ $SSH "
   agent-venv/bin/pip install -r agent/requirements.txt -q
   echo '✓ Agent dependencies installed'
 
+  # Knowledge RAG: ingest if embed key exists, else rely on synced chroma
+  if grep -qE '^(SILICONFLOW_API_KEY|TOKEN_DANCE_API_KEY|JINA_API_KEY)=.+' .env.local 2>/dev/null; then
+    set -a
+    . ./.env.local
+    set +a
+    agent-venv/bin/python -m agent.ingest && echo '✓ Knowledge base ingested' || echo '⚠ Knowledge ingest failed'
+  elif [ -d data/knowledge_chroma ]; then
+    echo '✓ Using synced knowledge_chroma (no embed key for re-ingest)'
+  else
+    echo '⚠ No knowledge_chroma and no SILICONFLOW_API_KEY — RAG disabled until ingest'
+  fi
+
   # Make scripts executable
   chmod +x deploy/start-agent.sh deploy/start.sh
 
@@ -65,18 +89,26 @@ $SSH "
   sudo cp /tmp/jm-portfolio-agent.service /etc/systemd/system/
   sudo cp /tmp/nginx-jm-portfolio.conf /etc/nginx/sites-available/jm-portfolio
 
-  sudo systemctl daemon-reload
+  sudo mkdir -p /etc/nginx/snippets
+  if [ -f $REMOTE_DIR/deploy/jm-admin-gate.conf ]; then
+    sudo cp $REMOTE_DIR/deploy/jm-admin-gate.conf /etc/nginx/snippets/jm-admin-gate.conf
+  fi
+  if [ ! -f /etc/nginx/jm-admin.htpasswd ]; then
+    sudo touch /etc/nginx/jm-admin.htpasswd
+    sudo chmod 640 /etc/nginx/jm-admin.htpasswd
+    echo '⚠ Run: bash deploy/setup-admin-access.sh --password YOUR_SECRET'
+  fi
 
-  # Enable both services
+  sudo systemctl daemon-reload
   sudo systemctl enable jm-portfolio.service
   sudo systemctl enable jm-portfolio-agent.service
 
-  # Nginx: enable site if not already
   if ! ls /etc/nginx/sites-enabled/jm-portfolio 2>/dev/null; then
     sudo ln -sf /etc/nginx/sites-available/jm-portfolio /etc/nginx/sites-enabled/
-    sudo nginx -t && sudo systemctl reload nginx
-    echo '✓ Nginx configured'
   fi
+
+  sudo nginx -t && sudo systemctl reload nginx
+  echo '✓ Nginx reloaded'
 "
 
 # ── 5. Restart services ──
