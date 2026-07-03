@@ -2,7 +2,7 @@
 tags: [projects, portfolio]
 sensitivity: 0
 source: data/projects.json
-last_updated: 2026-06-16
+last_updated: 2026-07-03
 ---
 
 # 05 · 重要项目索引
@@ -10,6 +10,13 @@ last_updated: 2026-06-16
 > 这里只放"人"的视角——项目对她的意义。结构化数据（STAR / tech_stack / achievements）在 `data/projects.json`，需要时一并检索。
 
 ## 主线项目（最近 12 个月）
+
+### 🌐 JM Portfolio · AI Host 个人站 · 个人项目
+- **JM 的位置**：独立产品 / 全栈开发（前端 + Agent + Admin + 部署）
+- **对她的意义**：**"个人品牌 + 数字分身"** —— 一处展示经历、又能对话接待访客的线上入口
+- **技术标志**：Next.js + LangGraph FastAPI Agent + Hybrid RAG（ChromaDB + projects.json）+ JD 匹配
+- **当前状态**：已上线 [fyjm.online](https://fyjm.online)，GitHub 开源
+- **JM 在这里展现的能力**：Agent 状态机设计、RAG grounding、简历系统与站点数据统一、Vibe Coding 全栈交付
 
 ### 🌙 Stacy Moon Agent · 个人项目
 - **JM 的位置**：Agent 后端负责人（3 人团队，JM 写 Agent、高高写 Web、糖糖写语音）
@@ -26,11 +33,11 @@ last_updated: 2026-06-16
 - **JM 在这里展现的能力**：三层架构（业务/引擎/输出）设计；Vibe Coding 独立出 MVP；跨域协同
 
 ### 💪 RoarCycle 循练 · 微信小程序
-- **JM 的位置**：独立产品 / 全栈开发
-- **对她的意义**：**"Stacy Sims 周期训练方法论的 AI 化"** —— 健身 + 女性 + AI 的交叉
-- **技术标志**：微信原生 + 腾讯云开发（4 个云函数）+ DeepSeek API
-- **当前状态**：v1.2.0 设计改版中（深色玻璃态设计系统 v2）
-- **JM 在这里展现的能力**：独立产品 0→1；中国食物数据库 + MET 算法的工程化；公众号内容运营
+- **JM 的位置**：独立产品 / 全栈开发（小程序 + 云函数 + Agent 联调）
+- **对她的意义**：**"Stacy Sims 周期训练方法论的 AI 化"** —— 健身 + 女性生理 + Agent First 的交叉验证场
+- **技术标志**：微信原生 + 云开发 askStacy + LangGraph roarcycle 子图 + MET 算法 + Human-in-the-loop 确认卡
+- **当前状态**：v1.7.0 Agent First 重构发版（Chat 行动面 / Fitness 仪表盘 / 记录咨询分流 / 离线步数解析）
+- **JM 在这里展现的能力**：Agent First 产品设计；记录 vs 咨询 intent 分流；108 项自动化测试；FemTech 双产品矩阵（与 Stacy Moon 共用 Agent 后端）
 
 ## 早期重要项目（写在简历里但更"背景"）
 

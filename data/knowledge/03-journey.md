@@ -1,7 +1,7 @@
 ---
 tags: [journey, education, career]
 sensitivity: 0
-last_updated: 2026-06-16
+last_updated: 2026-07-03
 ---
 
 # 03 · 成长路径
@@ -46,7 +46,7 @@ L4 Agent 负责人 → 智能全检 Agent、Stacy Moon Agent 的设计与工程�
 ## 现在的处境
 
 - **在职状态稳定** —— 华为岗位在出成果（智能全检 Agent MVP 已落地）
-- **副业在 Beta** —— Stacy Moon v0.5.0 部署上线，RoarCycle v1.2.0 设计改版中
+- **副业在 Beta** —— Stacy Moon Agent 已部署；RoarCycle v1.7.0 Agent First 重构发版（Chat 行动面 + 记录/咨询分流）
 - **开放机会 ≠ 急着跳** —— 看到匹配的才动（外企 / AI native / FemTech / 香港）
 - **节奏感**：主业出成果 + 副业验证模型 + 找下一个 2-3 年的复利位
 

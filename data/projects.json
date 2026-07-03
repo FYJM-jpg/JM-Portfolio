@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "owner": "Jamie (傅杨晶铭)",
-  "updated": "2026-06-13",
+  "updated": "2026-07-03",
   "profile": {
     "name": "傅杨晶铭 (Jamie)",
     "title": "AI Product Manager · Builder · Women in Tech",
@@ -195,11 +195,81 @@
       "desc": "基于 LangGraph 的围绝经期 AI 健康顾问，v1 已上线运行。"
     },
     {
+      "id": "p014",
+      "name": "RoarCycle 循练",
+      "role": "独立产品 / 全栈开发",
+      "org": "个人项目 · Stacy Sims 方法论 AI 化",
+      "period": "2025.12 - 至今",
+      "type": "personal",
+      "domain": [
+        "FemTech",
+        "女性健身",
+        "周期训练",
+        "AI Agent",
+        "微信小程序"
+      ],
+      "tech_stack": [
+        "微信小程序",
+        "微信云开发",
+        "LangGraph",
+        "FastAPI",
+        "DeepSeek API",
+        "MET 热量算法",
+        "Human-in-the-loop",
+        "Vibe Coding"
+      ],
+      "star": {
+        "situation": "活跃女性长期收到「少吃多练」等男性默认值缩放版建议，周期阶段、生命阶段与恢复需求被忽略；通用健身 App 把记录和咨询混在一起，AI 回复僵化、误触发记录流程。",
+        "task": "从 0 到 1 打造基于 Stacy Sims 研究框架的女性周期健身小程序，完成 Agent First 重构：Chat 为默认行动面，Fitness 为只读仪表盘，Ask Stacy 区分「记录」与「咨询」两类意图。",
+        "action": [
+          "Agent First 体验重构：首屏 Chat + 内嵌每日知识卡；运动/饮食/月经 Human-in-the-loop 待确认卡，确认后写入 Fitness 仪表盘",
+          "对接 Stacy Moon Agent（LangGraph roarcycle 子图）：intent 路由（train_log / train_advice / nutrition_log）、RAG 知识检索、档案缺口引导",
+          "工程化 MET 热量算法 + 中文食物库 + 周期阶段训练推荐；支持一条消息多项运动合并登记、中文步数（「两万步」）本地解析",
+          "离线兜底：云函数不可用时本地识别记录意图并弹出确认卡，咨询类保留关键词 mock；108 项自动化回归测试",
+          "Onboarding 训练偏好三分轨（新手 / 在练 / 周期优先）；饮食「未记录」≠「没吃」，避免错误训练限制"
+        ],
+        "result": "v1.7.0 发版；Agent First 闭环跑通；Stacy Moon Agent 后端已部署；微信云开发 askStacy 云函数待管理员绑号后上线"
+      },
+      "highlights": [
+        "Agent First：Chat 行动面 + Fitness 只读仪表盘",
+        "LangGraph intent 分流：记录 ≠ 咨询，Human-in-the-loop 确认卡",
+        "MET 算法 + 周期阶段推荐 + 中文步数/多项运动本地解析",
+        "108 项自动化测试；离线记录兜底"
+      ],
+      "achievements": [
+        "v1.7.0 Agent First 重构发版",
+        "Stacy Moon Agent roarcycle 子图联调完成",
+        "Z-Heronix 黑客松 FemTech 产品矩阵（Stacy Moon + RoarCycle）"
+      ],
+      "skills_demonstrated": [
+        "AI Agent 产品设计",
+        "微信小程序全栈",
+        "Human-in-the-loop 交互设计",
+        "FemTech 领域洞察",
+        "Vibe Coding 独立交付",
+        "测试驱动迭代"
+      ],
+      "portfolio_url": "https://github.com/libby0928/RoarCycle",
+      "jd_tags": [
+        "AI产品经理",
+        "AI Agent",
+        "FemTech",
+        "微信小程序",
+        "健康科技",
+        "0到1",
+        "Vibe Coding",
+        "女性健身"
+      ],
+      "scope": "personal",
+      "status": "Beta",
+      "desc": "基于 Stacy Sims 的女性周期健身小程序。Agent First 重构：Ask Stacy 区分记录与咨询，Human-in-the-loop 确认卡 + Fitness 仪表盘，v1.7.0。"
+    },
+    {
       "id": "p010",
       "name": "智能全检 Agent",
       "role": "AI 产品 / 模块负责人",
       "org": "华为 · 财经风控产品",
-      "period": "2026.H1 - 至今",
+      "period": "2026.01 - 至今",
       "type": "work",
       "domain": [
         "金融风控",
@@ -268,7 +338,7 @@
       "name": "AI 原生工作坊",
       "role": "发起人 / 主讲人",
       "org": "华为 · 财经数字化",
-      "period": "2026.H1 - 至今",
+      "period": "2026.03 - 至今",
       "type": "work-internal",
       "domain": [
         "AI 工程化",
@@ -386,66 +456,79 @@
     },
     {
       "id": "p008",
-      "name": "jm-portfolio — 个人作品集网站",
-      "role": "全栈开发者",
+      "name": "JM Portfolio · AI Host 个人站",
+      "role": "产品负责人 / 全栈开发",
       "org": "个人项目",
-      "period": "2026 - 至今",
+      "period": "2026 — 至今",
       "type": "personal",
       "domain": [
         "个人品牌",
+        "AI Agent",
         "Web 开发",
-        "AI 联动",
-        "求职工具"
+        "求职工具",
+        "RAG"
       ],
       "tech_stack": [
-        "Next.js 16 (Turbopack)",
+        "Next.js 16",
         "TypeScript",
-        "Tailwind CSS v4",
-        "Vercel AI SDK",
-        "Framer Motion",
-        "OpenAI",
-        "Cloudflare Pages"
+        "Tailwind CSS 4",
+        "FastAPI",
+        "LangGraph",
+        "ChromaDB",
+        "SiliconFlow",
+        "Python",
+        "Nginx",
+        "systemd"
       ],
       "star": {
-        "situation": "需要一个集中展示个人技术项目经历的作品集站点，同时希望具备 JD 匹配能力，未来投递不同岗位时可动态推荐最相关的项目经历和链接。",
-        "task": "从 0 到 1 构建现代化个人作品集网站，集成 AI 聊天互动功能和项目经历数据库，支持未来 JD 匹配推荐。",
+        "situation": "个人品牌需要一处可展示项目经历、又能与访客对话的线上入口；招聘者希望快速了解背景、追问项目细节，或粘贴 JD 查看匹配度，传统静态作品集无法满足。",
+        "task": "从 0 到 1 搭建作品集站点 + AI Host 数字分身，统一项目库、简历生成与对话检索的数据源，并支持 JD 智能匹配与后台内容管理。",
         "action": [
-          "使用 Next.js 16 + TypeScript + Tailwind CSS v4 搭建响应式作品集站（Hero/About/Skills/Experience/Projects/Contact 六大板块）",
-          "集成 Vercel AI SDK + OpenAI API 实现 AI 聊天互动功能",
-          "构建结构化项目经历数据库（projects.json），每个项目包含 STAR 经历 + 技术栈 + JD 标签",
-          "开发 JD 匹配工具（jd_matcher.py）：输入职位描述 → 匹配最相关项目 → 输出个人站链接 + 面试建议",
-          "配置 wrangler.toml 支持 Cloudflare Pages 一键部署"
+          "使用 Next.js 16 + Tailwind CSS 4 构建落地页、作品集、Admin CMS；Chat Widget 通过 API Route 代理至 Python Agent",
+          "基于 LangGraph 设计对话状态机：意图分类 → Hybrid RAG 检索 / JD 匹配 → Persona 生成 → 隐私护栏",
+          "构建双路检索：ChromaDB 个人知识库（BAAI/bge-m3）+ projects.json 项目库关键词检索，统一 grounding 避免幻觉",
+          "开发 JD 匹配引擎（jd_matcher.py）与 Admin 后台，projects.json 作为简历系统与站点内容的单一数据源",
+          "部署至腾讯云（Nginx + systemd），开源至 GitHub，SiliconFlow 统一 LLM 与 Embedding 调用"
         ],
-        "result": "Build 通过，本地预览正常；项目数据库和匹配工具已就绪；待打磨视觉后上线"
+        "result": "已上线 fyjm.online；AI Host 支持流式对话、JD 匹配与知识库检索；Admin 后台可维护项目/站点内容；简历生成与 Agent 共用同一项目库"
       },
       "highlights": [
-        "Next.js 16 + Tailwind CSS v4 + Framer Motion 现代化技术栈",
-        "Vercel AI SDK + OpenAI streaming AI 聊天",
-        "STAR 结构化项目数据库 + JD 智能匹配引擎",
-        "Cloudflare Pages 部署就绪"
+        "LangGraph Agent：意图路由 + Hybrid RAG + JD 匹配 + 隐私 guardrail",
+        "Next.js 前端 + FastAPI Agent + Admin CMS 全栈闭环",
+        "projects.json 统一驱动作品集、简历生成、Agent 检索",
+        "SiliconFlow DeepSeek-V3 + BAAI/bge-m3，65 chunks 知识库已入库",
+        "已部署上线 fyjm.online，代码开源 GitHub"
       ],
       "achievements": [
-        "Build 零错误通过",
-        "项目库 9 个 STAR 条目 + JD 匹配工具就绪"
+        "fyjm.online 正式上线运行",
+        "GitHub 开源：FYJM-jpg/JM-Portfolio",
+        "JD 匹配 + 流式 AI Host 对话上线",
+        "简历系统与 Agent 共用 projects.json 数据源"
       ],
       "skills_demonstrated": [
-        "React/Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "AI 集成",
-        "前端工程化",
-        "产品思维"
+        "AI Agent 设计",
+        "LangGraph / RAG",
+        "全栈开发",
+        "产品 0→1",
+        "Prompt Engineering",
+        "DevOps / 部署"
       ],
-      "portfolio_url": "https://jm-portfolio.com",
+      "portfolio_url": "https://fyjm.online",
       "jd_tags": [
-        "前端",
-        "React",
-        "Next.js",
-        "TypeScript",
-        "AI",
+        "AI产品经理",
+        "AI Agent",
         "全栈",
-        "作品集"
-      ]
+        "Next.js",
+        "LangGraph",
+        "RAG",
+        "FastAPI",
+        "0到1",
+        "作品集",
+        "Vibe Coding"
+      ],
+      "scope": "personal",
+      "status": "Live",
+      "desc": "个人作品集 + AI Host 数字分身。LangGraph Agent、Hybrid RAG、JD 匹配与 Admin 后台，已上线 fyjm.online。"
     },
     {
       "id": "p013",
@@ -679,7 +762,7 @@
       "name": "通用分析模型",
       "role": "BA / 模块负责人",
       "org": "华为 · 云山数字化部-业财数据产品",
-      "period": "2024.03 - 2025.02",
+      "period": "2023.09 - 2025.12",
       "type": "work",
       "domain": [
         "金融风控",
